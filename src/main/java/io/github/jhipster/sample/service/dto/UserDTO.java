@@ -74,5 +74,3 @@ public class UserDTO implements Serializable {
             "}";
     }
 }
-
-//test
